@@ -1,0 +1,45 @@
+.app-header {
+  background-color: rgba(86, 223, 191, 0.9);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 2rem 0;
+}
+
+.search-box input {
+  width: 50%;
+  border-radius: 25px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  border-radius: 25px;
+  padding: 10px 20px;
+}
+
+.country-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out;
+}
+
+.country-card:hover {
+  transform: scale(1.05);
+}
+.country-card img {
+  height: 150px;
+  object-fit: cover;
+}
+.country-card .card-body {
+  padding: 1rem;
+}
